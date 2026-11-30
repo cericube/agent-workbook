@@ -3,7 +3,6 @@
 
 import os
 import shutil
-from collections import defaultdict
 from pathlib import Path
 
 from dotenv import load_dotenv
@@ -11,55 +10,37 @@ from langchain_chroma import Chroma
 from langchain_core.documents import Document
 from langchain_google_genai import GoogleGenerativeAIEmbeddings
 from langchain_text_splitters import RecursiveCharacterTextSplitter
-from langchain_unstructured import UnstructuredLoader
 from pydantic import SecretStr
+from pypdf import PdfReader
 
-# pip install langchain-unstructured
-# pip install "unstructured[pdf]"
-# pip install langchain-chroma
+# 저장소 루트에서 uv sync로 실습에 필요한 패키지를 설치합니다.
 
 # 본 예제에서는 PDF의 문장이 여러 페이지에 걸쳐 이어지더라도 페이지별로 분리된다고 가정하며, 페이지 간 문맥 연결은 처리하지 않습니다.
 
-# 1. PDF 경로를 정하고 로더를 설정합니다.
-# with_name()으로 스크립트 경로의 파일 이름을 바꿔 같은 디렉터리의 PDF를 찾습니다.
+# 1. 스크립트와 같은 디렉터리에 있는 PDF를 찾습니다.
 pdf_path = Path(__file__).with_name("technical-cognitive-intent-debt-ko.pdf")
 
-# 이 로더는 아래 lazy_load()에서 PDF를 읽어 제목이나 문단 같은 요소를 반환합니다.
-loader = UnstructuredLoader(
-    file_path=str(pdf_path),  # PDF 경로를 문자열로 전달합니다.
-    partition_via_api=False,  # Unstructured API 대신 현재 환경에서 PDF를 분석합니다.
-    languages=["kor", "eng"],  # 분석에 사용할 언어 코드(한국어, 영어)
-    strategy="fast",  # PDF에 이미 포함된 텍스트를 우선 추출합니다.
-)
+# 2. pypdf로 각 페이지에 포함된 텍스트를 읽습니다.
+# 이미지로만 구성된 페이지의 글자는 OCR 없이 추출할 수 없습니다.
+with pdf_path.open("rb") as pdf_file:
+    reader = PdfReader(pdf_file)
+    pages: list[Document] = []
+    for page_index, pdf_page in enumerate(reader.pages):
+        text = pdf_page.extract_text().strip()
+        if not text:
+            continue
 
-# 2. PDF 요소에서 추출한 텍스트를 원본 페이지별로 모읍니다.
-# texts_by_page의 키는 PDF 페이지 번호이고, 값은 해당 페이지의 텍스트 문자열 목록입니다.
-# defaultdict(list)는 새 페이지의 텍스트를 처음 추가할 때 빈 리스트를 만듭니다.
-texts_by_page: dict[int, list[str]] = defaultdict(list)
-
-# lazy_load()는 제목이나 문단 같은 요소를 Document로 하나씩 반환합니다.
-for element in loader.lazy_load():
-    # 앞뒤 공백을 제거한 뒤 텍스트가 남은 요소만 모읍니다.
-    text = element.page_content.strip()
-    if text:
-        # 로더의 메타데이터에서 원본 페이지 번호를 읽어 그 페이지에 텍스트를 추가합니다.
-        texts_by_page[element.metadata["page_number"]].append(text)
-
-# 3. 텍스트가 있는 페이지를 번호순으로 정리해 페이지당 하나의 Document를 만듭니다.
-# pages는 Document 목록입니다. 각 Document의 page_content에는 페이지 본문이,
-# metadata에는 출처를 추적할 PDF 경로와 페이지 번호가 들어갑니다.
-pages = [
-    Document(
-        # 요소 사이에 빈 줄을 넣어 경계를 표시합니다.
-        page_content="\n\n".join(texts_by_page[page_number]),
-        metadata={
-            "source": str(pdf_path),  # 원본 PDF의 파일 경로
-            "page_number": page_number,  # 1부터 시작하는 PDF 페이지 번호
-            "page": page_number - 1,  # 0부터 시작하는 페이지 인덱스
-        },
-    )
-    for page_number in sorted(texts_by_page)
-]
+        # 3. 텍스트가 있는 페이지마다 원본 페이지 번호를 담은 Document를 만듭니다.
+        pages.append(
+            Document(
+                page_content=text,
+                metadata={
+                    "source": str(pdf_path),
+                    "page_number": page_index + 1,  # 1부터 시작하는 PDF 페이지 번호
+                    "page": page_index,  # 0부터 시작하는 페이지 인덱스
+                },
+            )
+        )
 
 # 4. 페이지 본문을 검색에 사용할 작은 조각으로 나눕니다.
 # 빈 줄이나 줄바꿈을 우선 경계로 삼아 조각의 크기를 조절합니다.

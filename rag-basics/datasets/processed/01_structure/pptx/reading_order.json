@@ -1,0 +1,1781 @@
+[
+  {
+    "ref": "#/body",
+    "parent": null,
+    "level": 0,
+    "label": "unspecified",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/groups/0",
+    "parent": "#/body",
+    "level": 1,
+    "label": "chapter",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/pictures/0",
+    "parent": "#/groups/0",
+    "level": 2,
+    "label": "picture",
+    "text_preview": "",
+    "locations": [
+      {
+        "page": 1,
+        "bbox": {
+          "l": 7915275.0,
+          "t": 519377.0,
+          "r": 11439525.0,
+          "b": 5509947.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/0",
+    "parent": "#/groups/0",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "ISMS-P 인증제도",
+    "locations": [
+      {
+        "page": 1,
+        "bbox": {
+          "l": 647700.0,
+          "t": 1457325.0,
+          "r": 7410450.0,
+          "b": 2409825.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/1",
+    "parent": "#/groups/0",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "2024 안내서 핵심 요약",
+    "locations": [
+      {
+        "page": 1,
+        "bbox": {
+          "l": 666750.0,
+          "t": 2562225.0,
+          "r": 7524750.0,
+          "b": 3371850.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/2",
+    "parent": "#/groups/0",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "인증 유형과 대상, 인증범위",
+    "locations": [
+      {
+        "page": 1,
+        "bbox": {
+          "l": 695325.0,
+          "t": 3819525.0,
+          "r": 7172325.0,
+          "b": 4867275.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/3",
+    "parent": "#/groups/0",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "심사 준비부터 사후관리까지",
+    "locations": [
+      {
+        "page": 1,
+        "bbox": {
+          "l": 695325.0,
+          "t": 3819525.0,
+          "r": 7172325.0,
+          "b": 4867275.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/4",
+    "parent": "#/groups/0",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "2024년 7월 발행본 기준",
+    "locations": [
+      {
+        "page": 1,
+        "bbox": {
+          "l": 714375.0,
+          "t": 5534025.0,
+          "r": 6905625.0,
+          "b": 5915025.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/groups/1",
+    "parent": "#/body",
+    "level": 1,
+    "label": "chapter",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/6",
+    "parent": "#/groups/1",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "인증 유형과 제도 운영체계",
+    "locations": [
+      {
+        "page": 2,
+        "bbox": {
+          "l": 619125.0,
+          "t": 457200.0,
+          "r": 11572875.0,
+          "b": 1314450.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/tables/0",
+    "parent": "#/groups/1",
+    "level": 2,
+    "label": "table",
+    "text_preview": "",
+    "locations": [
+      {
+        "page": 2,
+        "bbox": {
+          "l": 647700.0,
+          "t": 1647825.0,
+          "r": 11544300.0,
+          "b": 4524375.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/7",
+    "parent": "#/groups/1",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "의무대상자는 ISMS-P 인증으로 ISMS 인증의무를 이행할 수 있습니다.",
+    "locations": [
+      {
+        "page": 2,
+        "bbox": {
+          "l": 695325.0,
+          "t": 4829175.0,
+          "r": 11363325.0,
+          "b": 5400675.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/8",
+    "parent": "#/groups/1",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "정책: 과학기술정보통신부·개인정보보호위원회",
+    "locations": [
+      {
+        "page": 2,
+        "bbox": {
+          "l": 704850.0,
+          "t": 5562600.0,
+          "r": 11372850.0,
+          "b": 6219825.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/9",
+    "parent": "#/groups/1",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "인증: KISA·금융보안원(금융 분야)    심사: 지정 심사기관 등",
+    "locations": [
+      {
+        "page": 2,
+        "bbox": {
+          "l": 704850.0,
+          "t": 5562600.0,
+          "r": 11372850.0,
+          "b": 6219825.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/10",
+    "parent": "#/groups/1",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "2024.7 안내서 기준  ·  원문 4~8, 10~11쪽",
+    "locations": [
+      {
+        "page": 2,
+        "bbox": {
+          "l": 647700.0,
+          "t": 6343650.0,
+          "r": 10744200.0,
+          "b": 6581775.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/11",
+    "parent": "#/groups/1",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "02",
+    "locations": [
+      {
+        "page": 2,
+        "bbox": {
+          "l": 11049000.0,
+          "t": 6305550.0,
+          "r": 11620500.0,
+          "b": 6581775.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/groups/2",
+    "parent": "#/body",
+    "level": 1,
+    "label": "chapter",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/13",
+    "parent": "#/groups/2",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "인증기준의 구성",
+    "locations": [
+      {
+        "page": 3,
+        "bbox": {
+          "l": 619125.0,
+          "t": 457200.0,
+          "r": 11572875.0,
+          "b": 1314450.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/pictures/1",
+    "parent": "#/groups/2",
+    "level": 2,
+    "label": "picture",
+    "text_preview": "",
+    "locations": [
+      {
+        "page": 3,
+        "bbox": {
+          "l": 571500.0,
+          "t": 1666875.0,
+          "r": 7696200.0,
+          "b": 5686425.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/14",
+    "parent": "#/groups/2",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "80개",
+    "locations": [
+      {
+        "page": 3,
+        "bbox": {
+          "l": 8239125.0,
+          "t": 1714500.0,
+          "r": 11287125.0,
+          "b": 2476500.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/15",
+    "parent": "#/groups/2",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "ISMS 적용 항목",
+    "locations": [
+      {
+        "page": 3,
+        "bbox": {
+          "l": 8296275.0,
+          "t": 2581275.0,
+          "r": 11153775.0,
+          "b": 3390900.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/16",
+    "parent": "#/groups/2",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "16 + 64",
+    "locations": [
+      {
+        "page": 3,
+        "bbox": {
+          "l": 8296275.0,
+          "t": 2581275.0,
+          "r": 11153775.0,
+          "b": 3390900.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/17",
+    "parent": "#/groups/2",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "101개",
+    "locations": [
+      {
+        "page": 3,
+        "bbox": {
+          "l": 8220075.0,
+          "t": 3648075.0,
+          "r": 11363325.0,
+          "b": 4410075.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/18",
+    "parent": "#/groups/2",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "ISMS-P 적용 항목",
+    "locations": [
+      {
+        "page": 3,
+        "bbox": {
+          "l": 8296275.0,
+          "t": 4514850.0,
+          "r": 11344275.0,
+          "b": 5324475.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/19",
+    "parent": "#/groups/2",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "16 + 64 + 21",
+    "locations": [
+      {
+        "page": 3,
+        "bbox": {
+          "l": 8296275.0,
+          "t": 4514850.0,
+          "r": 11344275.0,
+          "b": 5324475.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/20",
+    "parent": "#/groups/2",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "항목 수는 일반 인증기준이며, 심사 중요도나 배점을 뜻하지 않습니다.",
+    "locations": [
+      {
+        "page": 3,
+        "bbox": {
+          "l": 695325.0,
+          "t": 5857875.0,
+          "r": 11363325.0,
+          "b": 6191250.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/21",
+    "parent": "#/groups/2",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "2024.7 안내서 기준  ·  원문 9~11쪽",
+    "locations": [
+      {
+        "page": 3,
+        "bbox": {
+          "l": 647700.0,
+          "t": 6343650.0,
+          "r": 10744200.0,
+          "b": 6581775.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/22",
+    "parent": "#/groups/2",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "03",
+    "locations": [
+      {
+        "page": 3,
+        "bbox": {
+          "l": 11049000.0,
+          "t": 6305550.0,
+          "r": 11620500.0,
+          "b": 6581775.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/groups/3",
+    "parent": "#/body",
+    "level": 1,
+    "label": "chapter",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/24",
+    "parent": "#/groups/3",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "ISMS 인증 의무대상 기준",
+    "locations": [
+      {
+        "page": 4,
+        "bbox": {
+          "l": 619125.0,
+          "t": 457200.0,
+          "r": 11572875.0,
+          "b": 1314450.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/tables/1",
+    "parent": "#/groups/3",
+    "level": 2,
+    "label": "table",
+    "text_preview": "",
+    "locations": [
+      {
+        "page": 4,
+        "bbox": {
+          "l": 647700.0,
+          "t": 1562100.0,
+          "r": 11544300.0,
+          "b": 5448300.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/25",
+    "parent": "#/groups/3",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "ISP·IDC는 매출·이용자 수와 무관합니다. VIDC는 매출·이용자 기준을 적용합니다.",
+    "locations": [
+      {
+        "page": 4,
+        "bbox": {
+          "l": 704850.0,
+          "t": 5610225.0,
+          "r": 11515725.0,
+          "b": 6257925.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/26",
+    "parent": "#/groups/3",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "금융회사는 매출·이용자 요건에서 제외하며, 의무 취득기한은 해당 연도 다음 해 8월 31일입니다.",
+    "locations": [
+      {
+        "page": 4,
+        "bbox": {
+          "l": 704850.0,
+          "t": 5610225.0,
+          "r": 11515725.0,
+          "b": 6257925.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/27",
+    "parent": "#/groups/3",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "2024.7 안내서 기준  ·  원문 17~21, 26, 42쪽",
+    "locations": [
+      {
+        "page": 4,
+        "bbox": {
+          "l": 647700.0,
+          "t": 6343650.0,
+          "r": 10744200.0,
+          "b": 6581775.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/28",
+    "parent": "#/groups/3",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "04",
+    "locations": [
+      {
+        "page": 4,
+        "bbox": {
+          "l": 11049000.0,
+          "t": 6305550.0,
+          "r": 11620500.0,
+          "b": 6581775.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/groups/4",
+    "parent": "#/body",
+    "level": 1,
+    "label": "chapter",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/30",
+    "parent": "#/groups/4",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "인증범위는 서비스와 개인정보 흐름으로 결정",
+    "locations": [
+      {
+        "page": 5,
+        "bbox": {
+          "l": 619125.0,
+          "t": 457200.0,
+          "r": 11572875.0,
+          "b": 1314450.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/pictures/2",
+    "parent": "#/groups/4",
+    "level": 2,
+    "label": "picture",
+    "text_preview": "",
+    "locations": [
+      {
+        "page": 5,
+        "bbox": {
+          "l": 633344.0,
+          "t": 1676400.0,
+          "r": 7662931.0,
+          "b": 6010275.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/31",
+    "parent": "#/groups/4",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "ISMS",
+    "locations": [
+      {
+        "page": 5,
+        "bbox": {
+          "l": 8096250.0,
+          "t": 1733550.0,
+          "r": 11239500.0,
+          "b": 2171700.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/32",
+    "parent": "#/groups/4",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "관련 시스템·조직·인력",
+    "locations": [
+      {
+        "page": 5,
+        "bbox": {
+          "l": 8105775.0,
+          "t": 2286000.0,
+          "r": 11439525.0,
+          "b": 3181350.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/33",
+    "parent": "#/groups/4",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "장소와 보호설비를 포함",
+    "locations": [
+      {
+        "page": 5,
+        "bbox": {
+          "l": 8105775.0,
+          "t": 2286000.0,
+          "r": 11439525.0,
+          "b": 3181350.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/34",
+    "parent": "#/groups/4",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "ISMS-P 추가 범위",
+    "locations": [
+      {
+        "page": 5,
+        "bbox": {
+          "l": 8096250.0,
+          "t": 3419475.0,
+          "r": 11477625.0,
+          "b": 3848100.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/35",
+    "parent": "#/groups/4",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "온라인·오프라인 개인정보",
+    "locations": [
+      {
+        "page": 5,
+        "bbox": {
+          "l": 8105775.0,
+          "t": 4000500.0,
+          "r": 11487150.0,
+          "b": 4914900.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/36",
+    "parent": "#/groups/4",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "처리 업무와 수탁자까지 포함",
+    "locations": [
+      {
+        "page": 5,
+        "bbox": {
+          "l": 8105775.0,
+          "t": 4000500.0,
+          "r": 11487150.0,
+          "b": 4914900.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/37",
+    "parent": "#/groups/4",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "클라우드는 서비스 유형별",
+    "locations": [
+      {
+        "page": 5,
+        "bbox": {
+          "l": 8105775.0,
+          "t": 5257800.0,
+          "r": 11439525.0,
+          "b": 5934075.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/38",
+    "parent": "#/groups/4",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "관리 책임에 따라 범위 설정",
+    "locations": [
+      {
+        "page": 5,
+        "bbox": {
+          "l": 8105775.0,
+          "t": 5257800.0,
+          "r": 11439525.0,
+          "b": 5934075.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/39",
+    "parent": "#/groups/4",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "2024.7 안내서 기준  ·  원문 27~39쪽",
+    "locations": [
+      {
+        "page": 5,
+        "bbox": {
+          "l": 647700.0,
+          "t": 6343650.0,
+          "r": 10744200.0,
+          "b": 6581775.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/40",
+    "parent": "#/groups/4",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "05",
+    "locations": [
+      {
+        "page": 5,
+        "bbox": {
+          "l": 11049000.0,
+          "t": 6305550.0,
+          "r": 11620500.0,
+          "b": 6581775.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/groups/5",
+    "parent": "#/body",
+    "level": 1,
+    "label": "chapter",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/42",
+    "parent": "#/groups/5",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "개인정보 처리 단계별 보호",
+    "locations": [
+      {
+        "page": 6,
+        "bbox": {
+          "l": 619125.0,
+          "t": 457200.0,
+          "r": 11572875.0,
+          "b": 1314450.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/pictures/3",
+    "parent": "#/groups/5",
+    "level": 2,
+    "label": "picture",
+    "text_preview": "",
+    "locations": [
+      {
+        "page": 6,
+        "bbox": {
+          "l": 552450.0,
+          "t": 1638300.0,
+          "r": 7658100.0,
+          "b": 5715000.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/43",
+    "parent": "#/groups/5",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "21개 항목",
+    "locations": [
+      {
+        "page": 6,
+        "bbox": {
+          "l": 8077200.0,
+          "t": 1781175.0,
+          "r": 11553825.0,
+          "b": 2447925.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/44",
+    "parent": "#/groups/5",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "개인정보 생명주기와",
+    "locations": [
+      {
+        "page": 6,
+        "bbox": {
+          "l": 8115300.0,
+          "t": 2695575.0,
+          "r": 11401425.0,
+          "b": 3743325.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/45",
+    "parent": "#/groups/5",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "정보주체 권리를 함께 점검",
+    "locations": [
+      {
+        "page": 6,
+        "bbox": {
+          "l": 8115300.0,
+          "t": 2695575.0,
+          "r": 11401425.0,
+          "b": 3743325.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/46",
+    "parent": "#/groups/5",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "흐름분석의 연결 대상",
+    "locations": [
+      {
+        "page": 6,
+        "bbox": {
+          "l": 8086725.0,
+          "t": 4105275.0,
+          "r": 11468100.0,
+          "b": 4600575.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/47",
+    "parent": "#/groups/5",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "처리 업무와 담당자",
+    "locations": [
+      {
+        "page": 6,
+        "bbox": {
+          "l": 8115300.0,
+          "t": 4724400.0,
+          "r": 11449050.0,
+          "b": 5886450.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/48",
+    "parent": "#/groups/5",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "정보시스템과 물리적 장소",
+    "locations": [
+      {
+        "page": 6,
+        "bbox": {
+          "l": 8115300.0,
+          "t": 4724400.0,
+          "r": 11449050.0,
+          "b": 5886450.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/49",
+    "parent": "#/groups/5",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "외부 제공·위탁 관계",
+    "locations": [
+      {
+        "page": 6,
+        "bbox": {
+          "l": 8115300.0,
+          "t": 4724400.0,
+          "r": 11449050.0,
+          "b": 5886450.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/50",
+    "parent": "#/groups/5",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "ISMS 인증을 선택하더라도 개인정보보호 관련 법적 요구사항은 준수해야 합니다.",
+    "locations": [
+      {
+        "page": 6,
+        "bbox": {
+          "l": 695325.0,
+          "t": 5915025.0,
+          "r": 11506200.0,
+          "b": 6248400.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/51",
+    "parent": "#/groups/5",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "2024.7 안내서 기준  ·  원문 10~11, 37~39쪽",
+    "locations": [
+      {
+        "page": 6,
+        "bbox": {
+          "l": 647700.0,
+          "t": 6343650.0,
+          "r": 10744200.0,
+          "b": 6581775.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/52",
+    "parent": "#/groups/5",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "06",
+    "locations": [
+      {
+        "page": 6,
+        "bbox": {
+          "l": 11049000.0,
+          "t": 6305550.0,
+          "r": 11620500.0,
+          "b": 6581775.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/groups/6",
+    "parent": "#/body",
+    "level": 1,
+    "label": "chapter",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/54",
+    "parent": "#/groups/6",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "중소기업 특례와 가상자산 예비인증",
+    "locations": [
+      {
+        "page": 7,
+        "bbox": {
+          "l": 619125.0,
+          "t": 457200.0,
+          "r": 11572875.0,
+          "b": 1314450.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/tables/2",
+    "parent": "#/groups/6",
+    "level": 2,
+    "label": "table",
+    "text_preview": "",
+    "locations": [
+      {
+        "page": 7,
+        "bbox": {
+          "l": 647700.0,
+          "t": 1657350.0,
+          "r": 11544300.0,
+          "b": 5076825.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/55",
+    "parent": "#/groups/6",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "중기업: 정보통신서비스 매출 300억 원 미만 또는 300억 원 이상이면서 설비·인증서비스 이용 요건 충족.",
+    "locations": [
+      {
+        "page": 7,
+        "bbox": {
+          "l": 695325.0,
+          "t": 5400675.0,
+          "r": 11534775.0,
+          "b": 6238875.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/56",
+    "parent": "#/groups/6",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "특례 제외: ISP·IDC·상급종합병원·대학교·금융회사·가상자산사업자. 세부 요건은 원문 확인이 필요합니다.",
+    "locations": [
+      {
+        "page": 7,
+        "bbox": {
+          "l": 695325.0,
+          "t": 5400675.0,
+          "r": 11534775.0,
+          "b": 6238875.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/57",
+    "parent": "#/groups/6",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "2024.7 안내서 기준  ·  원문 22~26쪽",
+    "locations": [
+      {
+        "page": 7,
+        "bbox": {
+          "l": 647700.0,
+          "t": 6343650.0,
+          "r": 10744200.0,
+          "b": 6581775.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/58",
+    "parent": "#/groups/6",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "07",
+    "locations": [
+      {
+        "page": 7,
+        "bbox": {
+          "l": 11049000.0,
+          "t": 6305550.0,
+          "r": 11620500.0,
+          "b": 6581775.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/groups/7",
+    "parent": "#/body",
+    "level": 1,
+    "label": "chapter",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/60",
+    "parent": "#/groups/7",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "인증 준비와 전체 진행 흐름",
+    "locations": [
+      {
+        "page": 8,
+        "bbox": {
+          "l": 619125.0,
+          "t": 457200.0,
+          "r": 11572875.0,
+          "b": 1314450.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/pictures/4",
+    "parent": "#/groups/7",
+    "level": 2,
+    "label": "picture",
+    "text_preview": "",
+    "locations": [
+      {
+        "page": 8,
+        "bbox": {
+          "l": 619125.0,
+          "t": 1564712.0,
+          "r": 7734300.0,
+          "b": 6179112.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/61",
+    "parent": "#/groups/7",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "2개월 이상",
+    "locations": [
+      {
+        "page": 8,
+        "bbox": {
+          "l": 8143875.0,
+          "t": 1647825.0,
+          "r": 11525250.0,
+          "b": 2257425.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/62",
+    "parent": "#/groups/7",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "신청 전 관리체계 운영 증적",
+    "locations": [
+      {
+        "page": 8,
+        "bbox": {
+          "l": 8162925.0,
+          "t": 2371725.0,
+          "r": 11496675.0,
+          "b": 2914650.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/63",
+    "parent": "#/groups/7",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "최소 8주 전",
+    "locations": [
+      {
+        "page": 8,
+        "bbox": {
+          "l": 8143875.0,
+          "t": 3238500.0,
+          "r": 11525250.0,
+          "b": 3829050.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/64",
+    "parent": "#/groups/7",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "희망 심사일 기준 신청",
+    "locations": [
+      {
+        "page": 8,
+        "bbox": {
+          "l": 8162925.0,
+          "t": 3933825.0,
+          "r": 11496675.0,
+          "b": 4457700.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/65",
+    "parent": "#/groups/7",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "약 6개월 이상",
+    "locations": [
+      {
+        "page": 8,
+        "bbox": {
+          "l": 8143875.0,
+          "t": 4800600.0,
+          "r": 11572875.0,
+          "b": 5400675.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/66",
+    "parent": "#/groups/7",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "준비부터 취득까지 소요",
+    "locations": [
+      {
+        "page": 8,
+        "bbox": {
+          "l": 8162925.0,
+          "t": 5486400.0,
+          "r": 11496675.0,
+          "b": 6181725.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/67",
+    "parent": "#/groups/7",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "범위·결함·심의에 따라 변동",
+    "locations": [
+      {
+        "page": 8,
+        "bbox": {
+          "l": 8162925.0,
+          "t": 5486400.0,
+          "r": 11496675.0,
+          "b": 6181725.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/68",
+    "parent": "#/groups/7",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "2024.7 안내서 기준  ·  원문 26, 42~46쪽",
+    "locations": [
+      {
+        "page": 8,
+        "bbox": {
+          "l": 647700.0,
+          "t": 6343650.0,
+          "r": 10744200.0,
+          "b": 6581775.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/69",
+    "parent": "#/groups/7",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "08",
+    "locations": [
+      {
+        "page": 8,
+        "bbox": {
+          "l": 11049000.0,
+          "t": 6305550.0,
+          "r": 11620500.0,
+          "b": 6581775.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/groups/8",
+    "parent": "#/body",
+    "level": 1,
+    "label": "chapter",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/71",
+    "parent": "#/groups/8",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "심사와 결함 보완조치",
+    "locations": [
+      {
+        "page": 9,
+        "bbox": {
+          "l": 619125.0,
+          "t": 457200.0,
+          "r": 11572875.0,
+          "b": 1314450.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/tables/3",
+    "parent": "#/groups/8",
+    "level": 2,
+    "label": "table",
+    "text_preview": "",
+    "locations": [
+      {
+        "page": 9,
+        "bbox": {
+          "l": 647700.0,
+          "t": 1609725.0,
+          "r": 11544300.0,
+          "b": 4591050.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/72",
+    "parent": "#/groups/8",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "40일 이내",
+    "locations": [
+      {
+        "page": 9,
+        "bbox": {
+          "l": 733425.0,
+          "t": 4895850.0,
+          "r": 4114800.0,
+          "b": 5543550.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/73",
+    "parent": "#/groups/8",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "최대 60일 연장",
+    "locations": [
+      {
+        "page": 9,
+        "bbox": {
+          "l": 4438650.0,
+          "t": 4895850.0,
+          "r": 8115300.0,
+          "b": 5543550.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/74",
+    "parent": "#/groups/8",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "총 100일",
+    "locations": [
+      {
+        "page": 9,
+        "bbox": {
+          "l": 8572500.0,
+          "t": 4895850.0,
+          "r": 11430000.0,
+          "b": 5543550.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/75",
+    "parent": "#/groups/8",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "기본 보완조치 기한",
+    "locations": [
+      {
+        "page": 9,
+        "bbox": {
+          "l": 752475.0,
+          "t": 5600700.0,
+          "r": 4038600.0,
+          "b": 6048375.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/76",
+    "parent": "#/groups/8",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "공문으로 연장 신청·확인",
+    "locations": [
+      {
+        "page": 9,
+        "bbox": {
+          "l": 4457700.0,
+          "t": 5600700.0,
+          "r": 8029575.0,
+          "b": 6057900.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/77",
+    "parent": "#/groups/8",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "이행점검 완료까지 포함",
+    "locations": [
+      {
+        "page": 9,
+        "bbox": {
+          "l": 8591550.0,
+          "t": 5600700.0,
+          "r": 11506200.0,
+          "b": 6057900.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/78",
+    "parent": "#/groups/8",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "2024.7 안내서 기준  ·  원문 44~50쪽",
+    "locations": [
+      {
+        "page": 9,
+        "bbox": {
+          "l": 647700.0,
+          "t": 6343650.0,
+          "r": 10744200.0,
+          "b": 6581775.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/79",
+    "parent": "#/groups/8",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "09",
+    "locations": [
+      {
+        "page": 9,
+        "bbox": {
+          "l": 11049000.0,
+          "t": 6305550.0,
+          "r": 11620500.0,
+          "b": 6581775.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/groups/9",
+    "parent": "#/body",
+    "level": 1,
+    "label": "chapter",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/81",
+    "parent": "#/groups/9",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "인증 취득 후 유지와 준비 확인사항",
+    "locations": [
+      {
+        "page": 10,
+        "bbox": {
+          "l": 619125.0,
+          "t": 457200.0,
+          "r": 11572875.0,
+          "b": 1314450.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/tables/4",
+    "parent": "#/groups/9",
+    "level": 2,
+    "label": "table",
+    "text_preview": "",
+    "locations": [
+      {
+        "page": 10,
+        "bbox": {
+          "l": 647700.0,
+          "t": 1619250.0,
+          "r": 11544300.0,
+          "b": 4286250.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/82",
+    "parent": "#/groups/9",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "준비 확인사항",
+    "locations": [
+      {
+        "page": 10,
+        "bbox": {
+          "l": 714375.0,
+          "t": 4686300.0,
+          "r": 11191875.0,
+          "b": 5124450.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/83",
+    "parent": "#/groups/9",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "인증 유형·의무 여부와 범위 확정",
+    "locations": [
+      {
+        "page": 10,
+        "bbox": {
+          "l": 733425.0,
+          "t": 5257800.0,
+          "r": 11496675.0,
+          "b": 6257925.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/84",
+    "parent": "#/groups/9",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "경영진·CISO·CPO 및 실무조직의 역할 확인",
+    "locations": [
+      {
+        "page": 10,
+        "bbox": {
+          "l": 733425.0,
+          "t": 5257800.0,
+          "r": 11496675.0,
+          "b": 6257925.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/85",
+    "parent": "#/groups/9",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "자산·개인정보 흐름·위험평가와 운영 증적의 지속 갱신",
+    "locations": [
+      {
+        "page": 10,
+        "bbox": {
+          "l": 733425.0,
+          "t": 5257800.0,
+          "r": 11496675.0,
+          "b": 6257925.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/86",
+    "parent": "#/groups/9",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "2024.7 안내서 기준  ·  원문 5~6, 12~13, 44, 51쪽",
+    "locations": [
+      {
+        "page": 10,
+        "bbox": {
+          "l": 647700.0,
+          "t": 6343650.0,
+          "r": 10744200.0,
+          "b": 6581775.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  },
+  {
+    "ref": "#/texts/87",
+    "parent": "#/groups/9",
+    "level": 2,
+    "label": "paragraph",
+    "text_preview": "10",
+    "locations": [
+      {
+        "page": 10,
+        "bbox": {
+          "l": 11049000.0,
+          "t": 6305550.0,
+          "r": 11620500.0,
+          "b": 6581775.0,
+          "coord_origin": "TOPLEFT"
+        }
+      }
+    ]
+  }
+]

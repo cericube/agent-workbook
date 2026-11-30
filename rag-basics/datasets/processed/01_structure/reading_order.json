@@ -1,0 +1,1738 @@
+[
+  {
+    "ref": "#/body",
+    "parent": null,
+    "level": 0,
+    "label": "unspecified",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/0",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "개인정보의 안전성 확보조치 기준",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/1",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "[시행 2026. 7. 1.] [개인정보보호위원회고시 제2026-9호, 2026.7.1., 일부개정]",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/2",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/3",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/4",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "개인정보보호위원회(신기술개인정보과), 02-2100-3067",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/5",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/6",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "제1장 총칙",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/7",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/groups/0",
+    "parent": "#/body",
+    "level": 1,
+    "label": "inline",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/8",
+    "parent": "#/groups/0",
+    "level": 2,
+    "label": "text",
+    "text_preview": "제1조",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/9",
+    "parent": "#/groups/0",
+    "level": 2,
+    "label": "text",
+    "text_preview": "(목적) 이 기준은 「개인정보 보호법」(이하 \"법\"이라 한다) 제29조와 같은 법 시행령(이하 \"영\"이라 한다) 제16조제2항, 제30조 및 제30조의2에 따라 개인정보처리자가 개",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/10",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/groups/1",
+    "parent": "#/body",
+    "level": 1,
+    "label": "inline",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/11",
+    "parent": "#/groups/1",
+    "level": 2,
+    "label": "text",
+    "text_preview": "제2조",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/12",
+    "parent": "#/groups/1",
+    "level": 2,
+    "label": "text",
+    "text_preview": "(정의) 이 기준에서 사용하는 용어의 뜻은 다음과 같다.",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/13",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "1. \"개인정보처리시스템\"이란 데이터베이스시스템 등 개인정보를 처리할 수 있도록 체계적으로 구성한 시스템을 말한다.",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/14",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "2. \"이용자\"란 「정보통신망 이용촉진 및 정보보호 등에 관한 법률」 제2조제1항제4호에 따른 정보통신서비스 제공자가 제공하는 정보통신서비스를 이용하는 자를 말한다.",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/15",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "3. \"접속기록\"이란 개인정보처리시스템에 접속하는 자가 개인정보처리시스템에 접속하여 수행한 업무내역에 대하여 식별자, 접속일시, 접속지 정보, 처리한 정보주체 정보, 수행업무 등을",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/16",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "4. \"정보통신망\"이란 「정보통신망 이용촉진 및 정보보호 등에 관한 법률」 제2조제1항제1호의 「전기통신사업법」 제2조제2호에 따른 전기통신설비를 이용하거나 전기통신설비와 컴퓨터 ",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/17",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "5. \"P2P(Peer to Peer)\"란 정보통신망을 통해 서버의 도움 없이 개인과 개인이 직접 연결되어 파일을 공유하는 것을 말한다.",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/18",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "6. \"공유설정\"이란 컴퓨터 소유자의 파일을 타인이 조회ㆍ변경ㆍ복사 등을 할 수 있도록 설정하는 것을 말한다.",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/19",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "7. \"모바일 기기\"란 무선망을 이용할 수 있는 스마트폰, 태블릿 컴퓨터 등 개인정보 처리에 이용되는 휴대용 기기를 말한다.",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/20",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "8. \"비밀번호\"란 정보주체 및 개인정보취급자 등이 개인정보처리시스템 또는 정보통신망을 관리하는 시스템 등에 접속할 때 식별자와 함께 입력하여 정당한 접속 권한을 가진 자라는 것을",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/21",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "9. \"생체정보\"란 지문, 얼굴, 홍채, 정맥, 음성, 필적 등 개인의 신체적, 생리적, 행동적 특징에 관한 정보로서 특정 개인을 인증ㆍ식별하거나 개인에 관한 특징을 알아보기 위해",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/22",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "10. \"생체인식정보\"란 생체정보 중 특정 개인을 인증 또는 식별할 목적으로 일정한 기술적 수단을 통해 처리되는 정보를 말한다.",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/23",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "11. \"인증정보\"란 개인정보처리시스템 또는 정보통신망을 관리하는 시스템 등에 접속을 요청하는 자의 신원을 검증하는데 사용되는 정보를 말한다.",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/24",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "12. \"내부망\"이란 인터넷망 차단, 접근 통제시스템 등에 의해 인터넷 구간에서의 접근이 통제 또는 차단되는 구간을 말한다.",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/25",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "13. \"위험도 분석\"이란 개인정보 유출에 영향을 미칠 수 있는 다양한 위험요소를 식별ㆍ평가하고 해당 위험요소를 적절하게 통제할 수 있는 방안 마련을 위한 종합적으로 분석하는 행위",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/26",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "14. \"보조저장매체\"란 이동형 하드디스크(HDD), 유에스비(USB)메모리 등 자료를 저장할 수 있는 매체로서 개인정보처리시스템 또는 개인용 컴퓨터 등과 쉽게 연결ㆍ분리할 수 있",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/27",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/28",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "제2장 개인정보의 안전성 확보조치",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/29",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/groups/2",
+    "parent": "#/body",
+    "level": 1,
+    "label": "inline",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/30",
+    "parent": "#/groups/2",
+    "level": 2,
+    "label": "text",
+    "text_preview": "제3조",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/31",
+    "parent": "#/groups/2",
+    "level": 2,
+    "label": "text",
+    "text_preview": "(안전조치의 적용 원칙) 개인정보처리자는 처리하는 개인정보의 보유 수, 유형 및 정보주체에게 미치는 영향 등을 고려하여 스스로의 환경에 맞는 개인정보의 안전성 확보에 필요한 조치를",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/32",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/groups/3",
+    "parent": "#/body",
+    "level": 1,
+    "label": "inline",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/33",
+    "parent": "#/groups/3",
+    "level": 2,
+    "label": "text",
+    "text_preview": "제4조",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/34",
+    "parent": "#/groups/3",
+    "level": 2,
+    "label": "text",
+    "text_preview": "(내부 관리계획의 수립ㆍ시행 및 점검) ① 개인정보처리자는 개인정보의 분실ㆍ도난ㆍ유출ㆍ위조ㆍ변조 또는 훼손되지 아니하도록 내부 의사결정 절차를 통하여 다음 각 호의 사항을 포함하는",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/35",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "1. 개인정보 보호 조직의 구성 및 운영에 관한 사항",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/36",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "2. 개인정보 보호책임자의 자격요건 및 지정에 관한 사항",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/37",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "3. 개인정보 보호책임자와 개인정보취급자의 역할 및 책임에 관한 사항",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/38",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "4. 개인정보취급자에 대한 관리ㆍ감독 및 교육에 관한 사항",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/39",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "5. 접근 권한의 관리에 관한 사항",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/40",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "6. 접근통제에 관한 사항",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/41",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "7. 개인정보의 암호화 조치에 관한 사항",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/42",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "8. 접속기록 보관 및 점검에 관한 사항",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/43",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "9. 악성프로그램 등 방지에 관한 사항",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/44",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "10. 개인정보의 유출, 도난 방지 등을 위한 취약점 점검에 관한 사항",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/45",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "11. 물리적 안전조치에 관한 사항",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/46",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "12. 출력ㆍ복사시 안전조치에 관한 사항",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/47",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "13. 개인정보의 파기에 관한 사항",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/48",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "14. 개인정보 유출사고 대응 계획 수립ㆍ시행에 관한 사항",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/49",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "15. 위험 분석 및 관리에 관한 사항",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/50",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "16. 개인정보 처리업무를 위탁하는 경우 수탁자에 대한 관리 및 감독에 관한 사항",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/51",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "17. 개인정보 내부 관리계획의 수립, 변경 및 승인에 관한 사항",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/52",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "18. 그 밖에 개인정보 보호를 위하여 필요한 사항",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/53",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "② 개인정보처리자는 다음 각 호의 사항을 정하여 개인정보 보호책임자 및 개인정보취급자를 대상으로 사업규모, 개인정보 보유 수, 업무성격 등에 따라 차등화하여 필요한 교육을 정기적으",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/54",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "1. 교육목적 및 대상",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/55",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "2. 교육 내용",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/56",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "3. 교육 일정 및 방법",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/57",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "③ 개인정보처리자는 제1항 각 호의 사항에 중요한 변경이 있는 경우에는 이를 즉시 반영하여 내부 관리계획을 수정하여 시행하고, 그 수정 이력을 관리하여야 한다.",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/58",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "④ 개인정보 보호책임자는 접근 권한 관리, 접속기록 보관 및 점검, 암호화 조치 등 내부 관리계획의 이행 실태를 연1회 이상 점검ㆍ관리 하여야 한다.",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/59",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/groups/4",
+    "parent": "#/body",
+    "level": 1,
+    "label": "inline",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/60",
+    "parent": "#/groups/4",
+    "level": 2,
+    "label": "text",
+    "text_preview": "제5조",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/61",
+    "parent": "#/groups/4",
+    "level": 2,
+    "label": "text",
+    "text_preview": "(접근 권한의 관리) ① 개인정보처리자는 개인정보처리시스템에 대한 접근 권한을 업무 수행에 필요한 최소한의 범위로 차등 부여하여야 한다.",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/62",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "② 개인정보처리자는 개인정보취급자 또는 개인정보취급자의 업무가 변경되었을 경우 지체 없이 개인정보처리시스템의 접근 권한을 변경 또는 말소하여야 한다.",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/63",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "③ 개인정보처리자는 제1항 및 제2항에 의한 권한 부여, 변경 또는 말소에 대한 내역을 기록하고, 그 기록을 최소 3년간 보관하여야 한다.",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/64",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "④ 개인정보처리자는 개인정보처리시스템에 접근할 수 있는 계정을 발급하는 경우 정당한 사유가 없는 한 개인정보취급자 별로 계정을 발급하고 다른 개인정보취급자와 공유되지 않도록 하여야",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/65",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "⑤ 개인정보처리자는 개인정보취급자 또는 정보주체의 인증수단을 안전하게 적용하고 관리하여야 한다.",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/66",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "⑥ 개인정보처리자는 정당한 권한을 가진 자만이 개인정보처리시스템에 접근할 수 있도록 일정 횟수 이상 인증에 실패한 경우 개인정보처리시스템에 대한 접근을 제한하는 등 필요한 조치를 ",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/67",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/groups/5",
+    "parent": "#/body",
+    "level": 1,
+    "label": "inline",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/68",
+    "parent": "#/groups/5",
+    "level": 2,
+    "label": "text",
+    "text_preview": "제6조",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/69",
+    "parent": "#/groups/5",
+    "level": 2,
+    "label": "text",
+    "text_preview": "(접근통제) ① 개인정보처리자는 정보통신망을 통한 불법적인 접근 및 침해사고 방지를 위해 다음 각 호의 안전조치를 하여야 한다.",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/70",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "1. 개인정보처리시스템에 대한 접속 권한을 인터넷 프로토콜(IP) 주소 등으로 제한하여 인가받지 않은 접근을 제한",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/71",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "2. 개인정보처리시스템에 접속한 인터넷 프로토콜(IP) 주소 등을 분석하여 개인정보 유출 시도 탐지 및 대응",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/72",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "② 개인정보처리자는 개인정보처리시스템에 대한 정당한 접근 권한을 가진 자(다만, 정보주체는 제외한다)가 정보통신망을 통해 외부에서 개인정보처리시스템에 접속하려는 경우 인증서, 보안",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/73",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "③ 개인정보처리자는 처리하는 개인정보가 인터넷 홈페이지, P2P, 공유설정 등을 통하여 권한이 없는 자에게 공개되거나 유출되지 않도록 개인정보처리시스템, 개인정보취급자의 컴퓨터 및",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/74",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "④ 개인정보처리자는 개인정보처리시스템에 대한 불법적인 접근 및 침해사고 방지를 위하여 개인정보취급자가 일정시간 이상 업무처리를 하지 않는 경우에는 자동으로 접속이 차단되도록 하는 ",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/75",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "⑤ 개인정보처리자는 업무용 모바일 기기의 분실ㆍ도난 등으로 개인정보가 유출되지 않도록 해당 모바일 기기에 비밀번호 설정 등의 보호조치를 하여야 한다.",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/76",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "⑥ 삭제",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/77",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/groups/6",
+    "parent": "#/body",
+    "level": 1,
+    "label": "inline",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/78",
+    "parent": "#/groups/6",
+    "level": 2,
+    "label": "text",
+    "text_preview": "제6조의2",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/79",
+    "parent": "#/groups/6",
+    "level": 2,
+    "label": "text",
+    "text_preview": "(인터넷망의 차단 조치 등) ① 전년도 말 기준 직전 3개월간 그 개인정보가 저장ㆍ관리되고 있는 이용자 수가 일일평균 100만명 이상인 개인정보처리자는 다음 각 호의 어느 하나에 ",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/80",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "1. 개인정보처리시스템에 대한 접근 권한을 설정할 수 있는 개인정보취급자",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/81",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "2. 개인정보처리시스템에서 개인정보를 다운로드 또는 파기할 수 있는 개인정보취급자",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/82",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "② 제1항제2호에도 불구하고 개인정보처리자는 내부 관리계획에서 정한 위험 분석 결과가 다음 각 호의 어느 하나에 해당하는 경우에는 제1항에 따른 인터넷망 차단 조치를 하지 아니할 ",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/83",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "1. 위험 분석 결과 확인된 위험이 현저히 낮은 경우",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/84",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "2. 위험 분석 결과 확인된 위험을 감소시킬 수 있는 보호조치를 적용한 경우. 이 경우 개인정보처리자는 [별표]에 따른 예시를 고려하여야 한다.",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/85",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/groups/7",
+    "parent": "#/body",
+    "level": 1,
+    "label": "inline",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/86",
+    "parent": "#/groups/7",
+    "level": 2,
+    "label": "text",
+    "text_preview": "제7조",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/87",
+    "parent": "#/groups/7",
+    "level": 2,
+    "label": "text",
+    "text_preview": "(개인정보의 암호화) ① 개인정보처리자는 비밀번호, 생체인식정보 등 인증정보를 저장 또는 정보통신망을 통하여 송ㆍ수신하는 경우에 이를 안전한 암호 알고리즘으로 암호화하여야 한다. ",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/88",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "② 개인정보처리자는 다음 각 호의 해당하는 이용자의 개인정보에 대해서는 안전한 암호 알고리즘으로 암호화하여 저장하여야 한다.",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/89",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "1. 주민등록번호",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/90",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "2. 여권번호",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/91",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "3. 운전면허번호",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/92",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "4. 외국인등록번호",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/93",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "5. 신용카드번호",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/94",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "6. 계좌번호",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/95",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "7. 생체인식정보",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/96",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "③ 개인정보처리자는 이용자가 아닌 정보주체의 개인정보를 다음 각 호와 같이 저장하는 경우에는 암호화하여야 한다.",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/97",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "1. 인터넷망 구간 및 인터넷망 구간과 내부망의 중간 지점(DMZ : Demilitarized Zone)에 고유식별정보를 저장하는 경우",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/98",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "2. 내부망에 고유식별정보를 저장하는 경우(다만, 주민등록번호 외의 고유식별정보를 저장하는 경우에는 다음 각 목의 기준에 따라 암호화의 적용여부 및 적용범위를 정하여 시행할 수 있",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/99",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "가. 법 제33조에 따른 개인정보 영향평가의 대상이 되는 공공기관의 경우에는 해당 개인정보 영향평가의 결과",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/100",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "나. 암호화 미적용시 위험도 분석에 따른 결과",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/101",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "④ 개인정보처리자는 개인정보를 정보통신망을 통하여 인터넷망 구간으로 송ㆍ수신하는 경우에는 이를 안전한 암호 알고리즘으로 암호화하여야 한다.",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/102",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "⑤ 개인정보처리자는 이용자의 개인정보 또는 이용자가 아닌 정보주체의 고유식별정보, 생체인식정보를 개인정보취급자의 컴퓨터, 모바일 기기 및 보조저장매체 등에 저장할 때에는 안전한 암",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/103",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "⑥ 10만명 이상의 정보주체에 관하여 개인정보를 처리하는 대기업ㆍ중견기업ㆍ공공기관 또는 100만명 이상의 정보주체에 관하여 개인정보를 처리하는 중소기업ㆍ단체에 해당하는 개인정보처리",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/104",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/groups/8",
+    "parent": "#/body",
+    "level": 1,
+    "label": "inline",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/105",
+    "parent": "#/groups/8",
+    "level": 2,
+    "label": "text",
+    "text_preview": "제8조",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/106",
+    "parent": "#/groups/8",
+    "level": 2,
+    "label": "text",
+    "text_preview": "(접속기록의 보관 및 점검) ① 개인정보처리자는 개인정보처리시스템에 접속한 자(다만, 정보주체는 제외한다)의 접속기록을 1년 이상 보관ㆍ관리하여야 한다. 다만, 다음 각 호의 어느",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/107",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "1. 5만명 이상의 정보주체에 관한 개인정보를 처리하는 개인정보처리시스템에 해당하는 경우",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/108",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "2. 고유식별정보 또는 민감정보를 처리하는 개인정보처리시스템에 해당하는 경우",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/109",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "3. 개인정보처리자로서 「전기통신사업법」제6조제1항에 따라 등록을 하거나 같은 항 단서에 따라 신고한 기간통신사업자에 해당하는 경우",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/110",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "② 개인정보처리자는 개인정보의 오ㆍ남용, 분실ㆍ도난ㆍ유출ㆍ위조ㆍ변조 또는 훼손 등에 대응하기 위하여 개인정보취급자의 개인정보처리시스템에 대한 접속기록 및 개인정보 다운로드 상황을 ",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/111",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "③ 개인정보처리자는 접속기록이 위ㆍ변조 및 도난, 분실되지 않도록 해당 접속기록을 안전하게 보관하기 위한 조치를 하여야 한다.",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/112",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/groups/9",
+    "parent": "#/body",
+    "level": 1,
+    "label": "inline",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/113",
+    "parent": "#/groups/9",
+    "level": 2,
+    "label": "text",
+    "text_preview": "제9조",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/114",
+    "parent": "#/groups/9",
+    "level": 2,
+    "label": "text",
+    "text_preview": "(악성프로그램 등 방지) ① 개인정보처리자는 악성프로그램 등을 방지ㆍ치료할 수 있는 보안 프로그램을 설치ㆍ운영하여야 하며, 다음 각 호의 사항을 준수하여야 한다.",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/115",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "1. 프로그램의 자동 업데이트 기능을 사용하거나, 정당한 사유가 없는 한 일 1회 이상 업데이트를 실시하는 등 최신의 상태로 유지",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/116",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "2. 발견된 악성프로그램 등에 대해 삭제 등 대응 조치",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/117",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "② 개인정보처리자는 악성프로그램 관련 경보가 발령된 경우 또는 사용 중인 응용 프로그램이나 운영체제 소프트웨어의 제작업체에서 보안 업데이트 공지가 있는 경우 정당한 사유가 없는 한",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/118",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/groups/10",
+    "parent": "#/body",
+    "level": 1,
+    "label": "inline",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/119",
+    "parent": "#/groups/10",
+    "level": 2,
+    "label": "text",
+    "text_preview": "제10조",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/120",
+    "parent": "#/groups/10",
+    "level": 2,
+    "label": "text",
+    "text_preview": "(물리적 안전조치) ① 개인정보처리자는 전산실, 자료보관실 등 개인정보를 보관하고 있는 물리적 보관 장소를 별도로 두고 있는 경우에는 이에 대한 출입통제 절차를 수립ㆍ운영하여야 한",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/121",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "② 개인정보처리자는 개인정보가 포함된 서류, 보조저장매체 등을 잠금장치가 있는 안전한 장소에 보관하여야 한다.",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/122",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "③ 개인정보처리자는 개인정보가 포함된 보조저장매체의 반출ㆍ입 통제를 위한 보안대책을 마련하여야 한다. 다만, 별도의 개인정보처리시스템을 운영하지 아니하고 업무용 컴퓨터 또는 모바일",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/123",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/groups/11",
+    "parent": "#/body",
+    "level": 1,
+    "label": "inline",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/124",
+    "parent": "#/groups/11",
+    "level": 2,
+    "label": "text",
+    "text_preview": "제11조",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/125",
+    "parent": "#/groups/11",
+    "level": 2,
+    "label": "text",
+    "text_preview": "(재해ㆍ재난 대비 안전조치) 10만명 이상의 정보주체에 관하여 개인정보를 처리하는 대기업ㆍ중견기업ㆍ공공기관 또는 100만명 이상의 정보주체에 관하여 개인정보를 처리하는 중소기업ㆍ단",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/126",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "1. 위기대응 매뉴얼 등 대응절차를 마련하고 정기적으로 점검",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/127",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "2. 개인정보처리시스템 백업 및 복구를 위한 계획을 마련",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/128",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/groups/12",
+    "parent": "#/body",
+    "level": 1,
+    "label": "inline",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/129",
+    "parent": "#/groups/12",
+    "level": 2,
+    "label": "text",
+    "text_preview": "제12조",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/130",
+    "parent": "#/groups/12",
+    "level": 2,
+    "label": "text",
+    "text_preview": "(출력ㆍ복사시 안전조치) ① 개인정보처리자는 개인정보처리시스템에서 개인정보의 출력시(인쇄, 화면표시, 파일생성 등) 용도를 특정하여야 하며, 용도에 따라 출력 항목을 최소화하여야 ",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/131",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "② 개인정보처리자는 개인정보가 포함된 종이 인쇄물, 개인정보가 복사된 외부 저장매체 등 개인정보의 출력ㆍ복사물을 안전하게 관리하기 위해 필요한 안전조치를 하여야 한다.",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/132",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/groups/13",
+    "parent": "#/body",
+    "level": 1,
+    "label": "inline",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/133",
+    "parent": "#/groups/13",
+    "level": 2,
+    "label": "text",
+    "text_preview": "제13조",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/134",
+    "parent": "#/groups/13",
+    "level": 2,
+    "label": "text",
+    "text_preview": "(개인정보의 파기) ① 개인정보처리자는 개인정보를 파기할 경우 다음 각 호 중 어느 하나의 조치를 하여야 한다.",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/135",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "1. 완전파괴(소각ㆍ파쇄 등)",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/136",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "2. 전용 소자장비(자기장을 이용해 저장장치의 데이터를 삭제하는 장비)를 이용하여 삭제",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/137",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "3. 데이터가 복원되지 않도록 초기화 또는 덮어쓰기 수행",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/138",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "② 개인정보처리자가 개인정보의 일부만을 파기하는 경우, 제1항의 방법으로 파기하는 것이 어려울 때에는 다음 각 호의 조치를 하여야 한다.",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/139",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "1. 전자적 파일 형태인 경우 : 개인정보를 삭제한 후 복구 및 재생되지 않도록 관리 및 감독",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/140",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "2. 제1호 외의 기록물, 인쇄물, 서면, 그 밖의 기록매체인 경우 : 해당 부분을 마스킹, 구멍 뚫기 등으로 삭제",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/141",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "③ 기술적 특성으로 제1항 및 제2항의 방법으로 파기하는 것이 현저히 곤란한 경우에는 법 제58조의2에 해당하는 정보로 처리하여 복원이 불가능하도록 조치를 하여야 한다.",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/142",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/143",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "제3장 공공시스템 운영기관 등의 개인정보 안전성 확보조치",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/144",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/groups/14",
+    "parent": "#/body",
+    "level": 1,
+    "label": "inline",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/145",
+    "parent": "#/groups/14",
+    "level": 2,
+    "label": "text",
+    "text_preview": "제14조",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/146",
+    "parent": "#/groups/14",
+    "level": 2,
+    "label": "text",
+    "text_preview": "(공공시스템운영기관의 안전조치 기준 적용) ① 다음 각 호의 어느 하나에 해당하는 개인정보처리시스템 중에서 개인정보보호위원회(이하 \"보호위원회\"라 한다)가 지정하는 개인정보처리시스",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/147",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "1. 2개 이상 기관의 공통 또는 유사한 업무를 지원하기 위하여 단일 시스템을 구축하여 다른 기관이 접속하여 이용할 수 있도록 한 단일접속 시스템으로서 다음 각 목의 어느 하나에 ",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/148",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "가. 100만명 이상의 정보주체에 관한 개인정보를 처리하는 시스템",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/149",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "나. 개인정보처리시스템에 대한 개인정보취급자의 수가 200명 이상인 시스템",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/150",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "다. 정보주체의 사생활을 현저히 침해할 우려가 있는 민감한 개인정보를 처리하는 시스템",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/151",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "2. 2개 이상 기관의 공통 또는 유사한 업무를 지원하기 위하여 표준이 되는 시스템을 개발하여 다른 기관이 운영할 수 있도록 배포한 표준배포 시스템으로서 대국민 서비스를 위한 행정",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/152",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "3. 기관의 고유한 업무 수행을 지원하기 위하여 기관별로 운영하는 개별 시스템으로서 다음 각 목의 어느 하나에 해당하는 경우",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/153",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "가. 100만명 이상의 정보주체에 관한 개인정보를 처리하는 시스템",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/154",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "나. 개인정보처리시스템에 대한 개인정보취급자의 수가 200명 이상인 시스템",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/155",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "다. 「주민등록법」에 따른 주민등록정보시스템과 연계하여 운영되는 시스템",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/156",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "라. 총 사업비가 100억원 이상인 시스템",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/157",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "② 제1항에도 불구하고 보호위원회는 다음 각 호의 어느 하나에 해당하는 개인정보처리시스템에 대하여는 공공시스템으로 지정하지 않을 수 있다.",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/158",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "1. 체계적인 개인정보 검색이 어려운 경우",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/159",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "2. 내부적 업무처리만을 위하여 사용되는 경우",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/160",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "3. 그 밖에 개인정보가 유출될 가능성이 상대적으로 낮은 경우로서 보호위원회가 인정하는 경우",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/161",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/groups/15",
+    "parent": "#/body",
+    "level": 1,
+    "label": "inline",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/162",
+    "parent": "#/groups/15",
+    "level": 2,
+    "label": "text",
+    "text_preview": "제15조",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/163",
+    "parent": "#/groups/15",
+    "level": 2,
+    "label": "text",
+    "text_preview": "(공공시스템운영기관의 내부 관리계획의 수립ㆍ시행) 공공시스템운영기관은 공공시스템 별로 다음 각 호의 사항을 포함하여 내부 관리계획을 수립ㆍ시행하여야 한다.",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/164",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "1. 영 제30조의2제4항에 따른 관리책임자(이하 \"관리책임자\"라 한다)의 지정에 관한 사항",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/165",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "2. 관리책임자의 역할 및 책임에 관한 사항",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/166",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "3. 제4조제1항제3호에 관한 사항 중 개인정보취급자의 역할 및 책임에 관한 사항",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/167",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "4. 제4조제1항제4호부터 제6호까지 및 제8호에 관한 사항",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/168",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "5. 제16조부터 제18조까지에 관한 사항",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/169",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/groups/16",
+    "parent": "#/body",
+    "level": 1,
+    "label": "inline",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/170",
+    "parent": "#/groups/16",
+    "level": 2,
+    "label": "text",
+    "text_preview": "제16조",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/171",
+    "parent": "#/groups/16",
+    "level": 2,
+    "label": "text",
+    "text_preview": "(공공시스템운영기관의 접근 권한의 관리) ① 공공시스템운영기관은 공공시스템에 대한 접근 권한을 부여, 변경 또는 말소하려는 때에는 인사정보와 연계하여야 한다.",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/172",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "② 공공시스템운영기관은 인사정보에 등록되지 않은 자에게 제5조제4항에 따른 계정을 발급해서는 안된다. 다만, 긴급상황 등 불가피한 사유가 있는 경우에는 그러하지 아니하며, 그 사유",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/173",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "③ 공공시스템운영기관은 제5조제4항에 따른 계정을 발급할 때에는 개인정보 보호 교육을 실시하고, 보안 서약을 받아야 한다.",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/174",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "④ 공공시스템운영기관은 정당한 권한을 가진 개인정보취급자에게만 접근 권한이 부여ㆍ관리되고 있는지 확인하기 위하여 제5조제3항에 따른 접근 권한 부여, 변경 또는 말소 내역 등을 반",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/175",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "⑤ 공공시스템에 접속하여 개인정보를 처리하는 기관(이하 \"공공시스템이용기관\"이라 한다)은 소관 개인정보취급자의 계정 발급 등 접근 권한의 부여ㆍ관리를 직접하는 경우 제2항부터 제4",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/176",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/groups/17",
+    "parent": "#/body",
+    "level": 1,
+    "label": "inline",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/177",
+    "parent": "#/groups/17",
+    "level": 2,
+    "label": "text",
+    "text_preview": "제17조",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/178",
+    "parent": "#/groups/17",
+    "level": 2,
+    "label": "text",
+    "text_preview": "(공공시스템운영기관의 접속기록의 보관 및 점검) ① 공공시스템 접속기록 등을 자동화된 방식으로 분석하여 불법적인 개인정보 유출 및 오용ㆍ남용 시도를 탐지하고 그 사유를 소명하도록 ",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/179",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "② 공공시스템운영기관은 공공시스템이용기관이 소관 개인정보취급자의 접속기록을 직접 점검할 수 있는 기능을 제공하여야 한다.",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/180",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/groups/18",
+    "parent": "#/body",
+    "level": 1,
+    "label": "inline",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/181",
+    "parent": "#/groups/18",
+    "level": 2,
+    "label": "text",
+    "text_preview": "제18조",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/182",
+    "parent": "#/groups/18",
+    "level": 2,
+    "label": "text",
+    "text_preview": "(공공시스템운영기관의 취약점 점검 및 조치) ① 공공시스템운영기관은 내부 관리계획에서 정한 취약점 점검을 공공시스템별로 연 1회 이상 실시하여야 한다.",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/183",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "② 공공시스템운영기관은 제1항에 따른 취약점 점검 외에 별도로 외부 전문기관 또는 외부 전문가에 의한 침투테스트를 공공시스템별로 연 1회 이상 실시하여야 한다.",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/184",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "③ 공공시스템운영기관은 제1항과 제2항에 따른 점검 결과 등에 따라 필요한 보완조치를 지체 없이 시행하여야 한다.",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/185",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/groups/19",
+    "parent": "#/body",
+    "level": 1,
+    "label": "inline",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/186",
+    "parent": "#/groups/19",
+    "level": 2,
+    "label": "text",
+    "text_preview": "제19조",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/187",
+    "parent": "#/groups/19",
+    "level": 2,
+    "label": "text",
+    "text_preview": "(재검토 기한) 개인정보보호위원회는 「행정규제기본법」 제8조 및 「훈령ㆍ예규 등의 발령 및 관리에 관한 규정」에 따라 이 고시에 대하여 2023년 9월 15일을 기준으로 매 3년이",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/188",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/189",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/190",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/groups/20",
+    "parent": "#/body",
+    "level": 1,
+    "label": "inline",
+    "text_preview": "",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/191",
+    "parent": "#/groups/20",
+    "level": 2,
+    "label": "text",
+    "text_preview": "부칙",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/192",
+    "parent": "#/groups/20",
+    "level": 2,
+    "label": "text",
+    "text_preview": " <제2026-9호,2026. 7. 1.>",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/193",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "이 고시는 발령한 날 부터 시행한다. 다만, 제15조제5호 및 제18조는 2027년 1월 1일부터 시행한다.",
+    "locations": []
+  },
+  {
+    "ref": "#/texts/194",
+    "parent": "#/body",
+    "level": 1,
+    "label": "text",
+    "text_preview": "",
+    "locations": []
+  }
+]

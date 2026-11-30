@@ -1,3 +1,52 @@
+# =============================================================================
+# pyproject.toml - Python 프로젝트 통합 설정 파일
+# =============================================================================
+# 프로젝트 정보, 패키지 의존성, 빌드 시스템, 개발 도구 설정 등을
+# 하나의 파일에서 통합 관리하는 Python 표준 설정 파일입니다.
+#
+# 주요 개발 도구 및 역할
+# - uv      : 패키지 설치, 의존성 관리 및 가상 환경 관리
+# - Pyright : Python 정적 타입 검사 (Pylance 타입 검사 엔진)
+# - Ruff    : 코드 품질 검사(Lint) 및 코드 포맷팅(Formatting)
+# - pytest  : 단위 테스트 및 통합 테스트
+#
+# 주요 설정 섹션
+# [project]                 : 프로젝트 기본 정보 및 패키지 의존성
+# [build-system]            : 패키지 빌드 시스템 설정
+# [dependency-groups]       : 개발 및 테스트용 의존성 관리
+# [tool.uv]                 : uv 패키지 관리 설정
+# [tool.pyright]            : 정적 타입 검사 설정
+# [tool.ruff]               : 코드 품질 검사 및 포맷팅 설정
+# [tool.ruff.lint]          : Lint 검사 규칙 설정
+# [tool.ruff.format]        : 코드 포맷팅 규칙 설정
+# [tool.pytest.ini_options] : 테스트 실행 환경 및 옵션 설정
+# =============================================================================
+
+[project]
+name = "agent-workbook"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "docling>=2.152.0",
+    "easyocr>=1.7.2",
+    "google-genai>=3.3.0",
+    "langchain>=1.5.2",
+    "langchain-chroma>=1.1.0",
+    "langchain-core>=1.8.1",
+    "langchain-google-genai>=4.5.0",
+    "langchain-text-splitters>=1.1.3",
+    "pydantic>=2.14.3",
+    "pymupdf>=2.1",
+    "pymupdf4llm>=2.1",
+    "pypdf>=6.21.4",
+    "python-docx>=1.2.0",
+    "python-dotenv>=1.2.4",
+]
+
+[dependency-groups]
+dev = ["ruff>=0.17.4"]
+
 [tool.ruff]
 # .python-version에 맞춰 Python 3.12 문법을 기준으로 검사합니다.
 target-version = "py312"
@@ -18,8 +67,13 @@ select = [
 ]
 
 [tool.ruff.format]
+# Ruff 포매터는 문자열에 큰따옴표를 우선 사용합니다.
 quote-style = "double"
+# 들여쓰기는 공백을 사용하고, 너비는 위의 indent-width 설정을 따릅니다.
 indent-style = "space"
 
 [tool.pyright]
+# 프로젝트에 기본 타입 검사 규칙을 적용합니다. 예를 들어 함수 인자와 반환값의 타입 불일치를 검사합니다.
 typeCheckingMode = "basic"
+# 모듈이 공개하지 않은 이름을 가져올 때 발생하는 reportPrivateImportUsage 진단을 프로젝트 전체에서 끕니다.
+reportPrivateImportUsage = "none"
